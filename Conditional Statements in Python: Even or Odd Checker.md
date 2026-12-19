@@ -34,7 +34,7 @@ For an input of `-3`:
 ```text
 Enter an integer: -3
 ODD
-
+```
 ## Result
 The program correctly identifies positive and negative integers as even or odd.
 
